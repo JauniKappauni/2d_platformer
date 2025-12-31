@@ -1,9 +1,18 @@
 #pragma once
+#include <raylib.h>
 
-class player
+class Player
 {
 private:
+    Vector2 velocity;
+    bool onGround;
+
 public:
-    player();
-    ~player();
+    Vector2 pos;
+    Vector2 size;
+    Player(Vector2 startPos);
+    ~Player();
+
+    void Update(float dt);
+    void Draw();
 };
